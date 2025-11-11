@@ -1,0 +1,49 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "nodemon index.ts",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "seed:templates": "ts-node scripts/seedSectionTemplate.ts"
+  },
+
+  "dependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.2",
+    "@types/jsonwebtoken": "^9.0.8",
+    "@types/mongoose": "^5.11.96",
+    "@types/multer": "^1.4.12",
+    "@types/multer-s3": "^3.0.3",
+    "axios": "^1.7.9",
+    "bath": "^3.0.1",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.7",
+    "expo": "~54.0.23",
+    "expo-status-bar": "~3.0.8",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.15.0",
+    "multer": "^1.4.5-lts.2",
+    "nodemailer": "^6.10.0",
+    "nodemon": "^3.1.10",
+    "path": "^0.12.7",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "sharp": "^0.34.3",
+    "shortid": "^2.2.17",
+    "slugify": "^1.6.6",
+    "stripe": "^17.5.0",
+    "ts-node": "^10.9.2"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}

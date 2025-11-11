@@ -1,0 +1,361 @@
+[{
+  "_id": {
+    "$oid": "68cf2a9883956681aab6c39a"
+  },
+  "name": "Awoof deals",
+  "slug": "awoof-deals",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/awoofdeals-1758407320538.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/awoofdeals1758407320538-thumb.jpg"
+  ],
+  "catType": "dealCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407320616"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407320616"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2ae483956681aab6c39c"
+  },
+  "name": "Up to 80% Off",
+  "slug": "up-to-80-off",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/upto80off-1758407396441.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/upto80off1758407396441-thumb.jpg"
+  ],
+  "catType": "dealCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407396470"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407396470"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2b0a83956681aab6c39e"
+  },
+  "name": "Banga deals",
+  "slug": "banga-deals",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/bangadeals-1758407434007.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/bangadeals1758407434007-thumb.jpg"
+  ],
+  "catType": "dealCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407434127"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407434127"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2b2583956681aab6c3a0"
+  },
+  "name": "New Arrivals",
+  "slug": "new-arrivals",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/newarrivals-1758407461413.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/newarrivals1758407461413-thumb.jpg"
+  ],
+  "catType": "dealCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407461438"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407461438"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2b4083956681aab6c3a2"
+  },
+  "name": "Groceries",
+  "slug": "groceries",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/groceries-1758407488293.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/groceries1758407488293-thumb.jpg"
+  ],
+  "catType": "dealCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407488318"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407488318"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2b5a83956681aab6c3a4"
+  },
+  "name": "Sporting deals",
+  "slug": "sporting-deals",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/sportingdeals-1758407514037.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/sportingdeals1758407514037-thumb.jpg"
+  ],
+  "catType": "dealCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407514063"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407514063"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2b7a83956681aab6c3a6"
+  },
+  "name": "Video Games",
+  "slug": "video-games",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/videogames-1758407546377.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/videogames1758407546377-thumb.jpg"
+  ],
+  "catType": "dealCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407546404"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407546404"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "name": "Phones & Tablets",
+  "slug": "phones-and-tablets",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/phonestablets-1758407620924.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/phonestablets1758407620924-thumb.jpg"
+  ],
+  "catType": "homeCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407621041"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407621041"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2bef83956681aab6c3aa"
+  },
+  "name": "TV & Audio",
+  "slug": "tv-and-audio",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/tvaudio-1758407663559.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/tvaudio1758407663559-thumb.jpg"
+  ],
+  "catType": "homeCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407663580"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407663580"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2c1083956681aab6c3ac"
+  },
+  "name": "Beauty Must Have",
+  "slug": "beauty-must-have",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/beautymusthave-1758407696406.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/beautymusthave1758407696406-thumb.jpg"
+  ],
+  "catType": "homeCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407696423"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407696423"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2c2d83956681aab6c3ae"
+  },
+  "name": "Appliances",
+  "slug": "appliances",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/appliances-1758407725853.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/appliances1758407725853-thumb.jpg"
+  ],
+  "catType": "homeCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407725869"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407725869"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2c5083956681aab6c3b0"
+  },
+  "name": "Generators & Inverters",
+  "slug": "generators-and-inverters",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/generatorsinverters-1758407760286.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/generatorsinverters1758407760286-thumb.jpg"
+  ],
+  "catType": "homeCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407760317"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407760317"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2c6583956681aab6c3b2"
+  },
+  "name": "Fashion",
+  "slug": "fashion",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/fashion-1758407781682.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/fashion1758407781682-thumb.jpg"
+  ],
+  "catType": "homeCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407781697"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407781697"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2c8383956681aab6c3b4"
+  },
+  "name": "Home & Office",
+  "slug": "home-and-office",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/homeoffice-1758407811031.jpg"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/homeoffice1758407811031-thumb.jpg"
+  ],
+  "catType": "homeCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407811059"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407811059"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68cf2c9883956681aab6c3b6"
+  },
+  "name": "Computing",
+  "slug": "computing",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/computing-1758407832716.png"
+  ],
+  "thumbnailUrl": [
+    "http://172.20.10.4:8082/assets/computing1758407832716-thumb.jpg"
+  ],
+  "catType": "homeCat",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1758407832742"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1758407832742"
+    }
+  },
+  "__v": 0
+}]

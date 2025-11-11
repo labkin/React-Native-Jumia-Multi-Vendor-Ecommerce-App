@@ -1,0 +1,779 @@
+[{
+  "_id": {
+    "$oid": "68f1ca0d652c0b3c34721a30"
+  },
+  "name": "XIAOMI Redmi A3",
+  "slug": "xiaomi-redmi-a3",
+  "description": "This is a description for Redmi products",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/xiaomiredmia3-1760676365381.png",
+    "http://172.20.10.4:8082/assets/xiaomiredmia3-1760676365411.png",
+    "http://172.20.10.4:8082/assets/xiaomiredmia3-1760676365426.png",
+    "http://172.20.10.4:8082/assets/xiaomiredmia3-1760676365454.png"
+  ],
+  "price": 148100,
+  "originalPrice": 370250,
+  "discount": 60,
+  "sku": "SKU-bc896958",
+  "rating": 3.3,
+  "reviewCount": 11,
+  "quantity": 25,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760445776006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [
+    "flash_sale_priority",
+    "best_selling"
+  ],
+  "isFlashSales": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68e72e3fc0ddd6f30955a4a7"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphone"
+  ],
+  "salesCount": 10,
+  "viewCount": 30,
+  "relevanceScore": 0.9929982621934477,
+  "sponsoredRank": 2866,
+  "vendor": {
+    "$oid": "68f164c4652c0b3c34721a2e"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760676365644"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760676365644"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f30fa0652c0b3c34721a34"
+  },
+  "name": "SAMSUNG GALAXY A15",
+  "slug": "samsung-galaxy-a15",
+  "description": "This is a description for Samsung products",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/samsunggalaxya15-1760759712065.png",
+    "http://172.20.10.4:8082/assets/samsunggalaxya15-1760759712071.png"
+  ],
+  "price": 138500,
+  "originalPrice": 230833.33,
+  "discount": 40,
+  "sku": "SKU-SG-A15-001",
+  "rating": 4.8,
+  "reviewCount": 113,
+  "quantity": 47,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [
+    "sponsored",
+    "popularity"
+  ],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68e72f1ec0ddd6f30955a4af"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphone"
+  ],
+  "salesCount": 33,
+  "viewCount": 70,
+  "relevanceScore": 0.5546766720748666,
+  "sponsoredRank": 973,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760759712091"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760759712091"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f31dcd1bc53e20bdde135d"
+  },
+  "name": "SAMSUNG GALAXY A05",
+  "slug": "samsung-galaxy-a05",
+  "description": "This is a description for Samsung products",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/samsunggalaxya05-1760763341012.png",
+    "http://172.20.10.4:8082/assets/samsunggalaxya05-1760763341021.png",
+    "http://172.20.10.4:8082/assets/samsunggalaxya05-1760763341022.png"
+  ],
+  "price": 30600,
+  "originalPrice": 34000,
+  "discount": 10,
+  "sku": "SKU-SG-A05-011",
+  "rating": 3.6,
+  "reviewCount": 5,
+  "quantity": 14,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [
+    "sponsored",
+    "best_selling"
+  ],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68e72f1ec0ddd6f30955a4af"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphone"
+  ],
+  "salesCount": 5,
+  "viewCount": 18,
+  "relevanceScore": 0.5596438238087665,
+  "sponsoredRank": 620,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760763341080"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760763341080"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f322ec1bc53e20bdde135f"
+  },
+  "name": "SAMSUNG GALAXY A26",
+  "slug": "samsung-galaxy-a26",
+  "description": "This is a description for Samsung products",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/samsunggalaxya26-1760764652194.JPG",
+    "http://172.20.10.4:8082/assets/samsunggalaxya26-1760764652194.JPG",
+    "http://172.20.10.4:8082/assets/samsunggalaxya26-1760764652196.JPG"
+  ],
+  "price": 107200,
+  "originalPrice": 268000,
+  "discount": 9,
+  "sku": "SKU-SG-A26-018",
+  "rating": 4,
+  "reviewCount": 27,
+  "quantity": 14,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [
+    "best_selling"
+  ],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68e72f1ec0ddd6f30955a4af"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphone"
+  ],
+  "salesCount": 2,
+  "viewCount": 8,
+  "relevanceScore": 0.196131710496655,
+  "sponsoredRank": 3116,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760764652210"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760764652210"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f47446fd3905056e9799ec"
+  },
+  "name": "Redmi A1",
+  "slug": "redmi-a1",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/redmia1-1760851014374.JPG",
+    "http://172.20.10.4:8082/assets/redmia1-1760851014413.JPG",
+    "http://172.20.10.4:8082/assets/redmia1-1760851014414.JPG"
+  ],
+  "price": 24200,
+  "originalPrice": 27800,
+  "discount": 35,
+  "sku": "SKU-RDMI-A1-001",
+  "rating": 4,
+  "reviewCount": 27,
+  "quantity": 10,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [
+    "best_selling"
+  ],
+  "isFlashSales": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68e72e3fc0ddd6f30955a4a7"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphone"
+  ],
+  "salesCount": 7,
+  "viewCount": 17,
+  "relevanceScore": 0.9929982621934477,
+  "sponsoredRank": 3124,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760851014544"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760851014544"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f47cf4fd3905056e9799ee"
+  },
+  "name": "XIAOMI Redmi 15",
+  "slug": "xiaomi-redmi-15",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/xiaomiredmi15-1760853236678.JPG"
+  ],
+  "price": 21200,
+  "originalPrice": 26800,
+  "discount": 30,
+  "sku": "SKU-RDMI-15-002",
+  "rating": 3,
+  "reviewCount": 25,
+  "quantity": 27,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68e72e3fc0ddd6f30955a4a7"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphones"
+  ],
+  "salesCount": 91,
+  "viewCount": 275,
+  "relevanceScore": 0.2129982621934477,
+  "sponsoredRank": 104,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760853236698"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760853236698"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f4d0bafd3905056e9799f0"
+  },
+  "name": "Apple IPhone 13",
+  "slug": "apple-iphone-13",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/appleiphone13-1760874682631.JPG",
+    "http://172.20.10.4:8082/assets/appleiphone13-1760874682637.JPG"
+  ],
+  "price": 31200,
+  "originalPrice": 36800,
+  "discount": 24,
+  "sku": "SKU-AIP-13-002",
+  "rating": 4.5,
+  "reviewCount": 45,
+  "quantity": 15,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphones"
+  ],
+  "salesCount": 44,
+  "viewCount": 135,
+  "relevanceScore": 0.3129982621934477,
+  "sponsoredRank": 10,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760874682730"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760874682730"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f4d32917c7493cf84f0412"
+  },
+  "name": "Apple IPhone 14 Pro",
+  "slug": "apple-iphone-14-pro",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/appleiphone14pro-1760875305649.JPG",
+    "http://172.20.10.4:8082/assets/appleiphone14pro-1760875305655.JPG"
+  ],
+  "price": 41200,
+  "originalPrice": 46800,
+  "discount": 20,
+  "sku": "SKU-AIP-14P-003",
+  "rating": 2.5,
+  "reviewCount": 45,
+  "quantity": 25,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphones"
+  ],
+  "salesCount": 3,
+  "viewCount": 15,
+  "relevanceScore": 0.1129982621934477,
+  "sponsoredRank": 9998,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760875305703"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760875305703"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f4d44017c7493cf84f0414"
+  },
+  "name": "Apple IPhone XR",
+  "slug": "apple-iphone-xr",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/appleiphonexr-1760875584091.JPG",
+    "http://172.20.10.4:8082/assets/appleiphonexr-1760875584091.JPG"
+  ],
+  "price": 21200,
+  "originalPrice": 26800,
+  "discount": 20,
+  "sku": "SKU-AIP-XR-004",
+  "rating": 2.8,
+  "reviewCount": 25,
+  "quantity": 18,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "smartphones"
+  ],
+  "salesCount": 105,
+  "viewCount": 650,
+  "relevanceScore": 0.1129982621934477,
+  "sponsoredRank": 9996,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760875584101"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760875584101"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f4eff33641e81807811bb8"
+  },
+  "name": "PL205*2pcs Power Bank",
+  "slug": "pl2052pcs-power-bank",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/pl2052pcspowerbank-1760882675278.jpg",
+    "http://172.20.10.4:8082/assets/pl2052pcspowerbank-1760882675321.jpg"
+  ],
+  "price": 7994,
+  "originalPrice": 8800,
+  "discount": 20,
+  "sku": "SKU-Ph-PB-001",
+  "rating": 4.8,
+  "reviewCount": 59,
+  "quantity": 18,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [
+    "sponsored"
+  ],
+  "isFlashSales": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "Power_Bank",
+    "Philly"
+  ],
+  "salesCount": 84,
+  "viewCount": 468,
+  "relevanceScore": 0.2129982621934477,
+  "sponsoredRank": 46,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760882675394"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760882675394"
+    }
+  },
+  "__v": 0,
+  "brand": "68f4e87b3641e81807811bb5"
+},{
+  "_id": {
+    "$oid": "68f4f3503641e81807811bba"
+  },
+  "name": "Philly 65W Type-c Charger",
+  "slug": "philly-65w-type-c-charger",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/philly65wtypeccharger-1760883536527.jpg",
+    "http://172.20.10.4:8082/assets/philly65wtypeccharger-1760883536527.jpg"
+  ],
+  "price": 3994,
+  "originalPrice": 4800,
+  "discount": 5,
+  "sku": "SKU-Ph-CHRG-001",
+  "rating": 3.8,
+  "reviewCount": 9,
+  "quantity": 5,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68f4e87b3641e81807811bb5"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "Charger",
+    "Philly"
+  ],
+  "salesCount": 300,
+  "viewCount": 1200,
+  "relevanceScore": 0.0129982621934477,
+  "sponsoredRank": 9999,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760883536539"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760883536539"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f4f4063641e81807811bbc"
+  },
+  "name": "Philly 20000mAh Power Bank",
+  "slug": "philly-20000mah-power-bank",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/philly20000mahpowerbank-1760883718196.jpg"
+  ],
+  "price": 5994,
+  "originalPrice": 7800,
+  "discount": 5,
+  "sku": "SKU-Ph-PB-002",
+  "rating": 1.8,
+  "reviewCount": 9,
+  "quantity": 5,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68f4e87b3641e81807811bb5"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "Power_Bank",
+    "Philly"
+  ],
+  "salesCount": 7,
+  "viewCount": 10,
+  "relevanceScore": 0.0129982621934477,
+  "sponsoredRank": 9999,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760883718214"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760883718214"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f4f49d3641e81807811bbe"
+  },
+  "name": "PL203_2pcs Power Bank",
+  "slug": "pl2032pcs-power-bank",
+  "description": "This is a description for a good product",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/pl2032pcspowerbank-1760883869065.jpg",
+    "http://172.20.10.4:8082/assets/pl2032pcspowerbank-1760883869065.jpg"
+  ],
+  "price": 7994,
+  "originalPrice": 9800,
+  "discount": 5,
+  "sku": "SKU-Ph-PB-003",
+  "rating": 1.8,
+  "reviewCount": 9,
+  "quantity": 5,
+  "dealStartDate": {
+    "$date": {
+      "$numberLong": "1760704976006"
+    }
+  },
+  "dealEndDate": {
+    "$date": {
+      "$numberLong": "1761741776006"
+    }
+  },
+  "promo_flag": [],
+  "isFlashSales": false,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "brand": {
+    "$oid": "68f4e87b3641e81807811bb5"
+  },
+  "section": [],
+  "subcategories": [],
+  "tags": [
+    "Power_Bank",
+    "Philly"
+  ],
+  "salesCount": 20,
+  "viewCount": 50,
+  "relevanceScore": 0.0129982621934477,
+  "sponsoredRank": 9999,
+  "vendor": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760883869074"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760883869074"
+    }
+  },
+  "__v": 0
+}]

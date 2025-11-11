@@ -1,0 +1,73 @@
+[{
+  "_id": {
+    "$oid": "68f164c4652c0b3c34721a2e"
+  },
+  "name": "mCode store",
+  "slug": "mcode-store",
+  "email": "mcode@gmail.com",
+  "phone": "123456789",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/mcodestore-1760650436117.png"
+  ],
+  "address": "the vendor ",
+  "isVerified": true,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760650436150"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760650436150"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f30da3652c0b3c34721a32"
+  },
+  "name": "Excel store",
+  "slug": "excel-store",
+  "email": "excelStores@gmail.com",
+  "phone": "1234567",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/excelstore-1760759203642.png"
+  ],
+  "address": "the vendor ",
+  "isVerified": true,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760759203724"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760759203724"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f318a1652c0b3c34721a36"
+  },
+  "name": "PHILLY OFFICIAL STORE",
+  "slug": "philly-official-store",
+  "email": "phillyStores@gmail.com",
+  "phone": "123456",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/phillyofficialstore-1760762017399.png"
+  ],
+  "address": "the vendor ",
+  "isVerified": true,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760762017410"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760762017410"
+    }
+  },
+  "__v": 0
+}]

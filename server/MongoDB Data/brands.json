@@ -1,0 +1,178 @@
+[{
+  "_id": {
+    "$oid": "68e72df5c0ddd6f30955a4a5"
+  },
+  "name": "Tecno Brands",
+  "slug": "tecno-brands",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/tecnobrands-1759981045676.png"
+  ],
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d8d68f43c45965b146db"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759981045695"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759981045695"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72e3fc0ddd6f30955a4a7"
+  },
+  "name": "Redmi Brands",
+  "slug": "redmi-brands",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/redmibrands-1759981119671.png"
+  ],
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d8d68f43c45965b146db"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759981119679"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759981119679"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72e7cc0ddd6f30955a4a9"
+  },
+  "name": "Oraimo Brands",
+  "slug": "oraimo-brands",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/oraimobrands-1759981180473.png"
+  ],
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d8d68f43c45965b146db"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759981180480"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759981180480"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72eb7c0ddd6f30955a4ab"
+  },
+  "name": "Infinix Brands",
+  "slug": "infinix-brands",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/infinixbrands-1759981239686.png"
+  ],
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d8d68f43c45965b146db"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759981239694"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759981239694"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72eecc0ddd6f30955a4ad"
+  },
+  "name": "Itel Brands",
+  "slug": "itel-brands",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/itelbrands-1759981292291.png"
+  ],
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d8d68f43c45965b146db"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759981292296"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759981292296"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72f1ec0ddd6f30955a4af"
+  },
+  "name": "Samsung Brands",
+  "slug": "samsung-brands",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/samsungbrands-1759981342328.png"
+  ],
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d8d68f43c45965b146db"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759981342331"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759981342331"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68f4e87b3641e81807811bb5"
+  },
+  "name": "Philly Official Store",
+  "slug": "philly-official-store",
+  "imageUrl": [],
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760880763815"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760880763815"
+    }
+  },
+  "__v": 0
+}]

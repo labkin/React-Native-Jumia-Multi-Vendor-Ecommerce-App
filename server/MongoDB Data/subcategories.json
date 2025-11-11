@@ -1,0 +1,163 @@
+[{
+  "_id": {
+    "$oid": "68e72b31c0ddd6f30955a499"
+  },
+  "name": "Android",
+  "slug": "android",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/android-1759980337302.png"
+  ],
+  "isActive": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d2408f43c45965b146d3"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759980337530"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759980337530"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72ba5c0ddd6f30955a49b"
+  },
+  "name": "iphone",
+  "slug": "iphone",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/iphone-1759980453896.png"
+  ],
+  "isActive": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d2408f43c45965b146d3"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759980453903"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759980453903"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72bf3c0ddd6f30955a49d"
+  },
+  "name": "Tablet",
+  "slug": "tablet",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/tablet-1759980531894.jpg"
+  ],
+  "isActive": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d2408f43c45965b146d3"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759980531904"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759980531904"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72c22c0ddd6f30955a49f"
+  },
+  "name": "Renewed Phones",
+  "slug": "renewed-phones",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/renewedphones-1759980578857.png"
+  ],
+  "isActive": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d2408f43c45965b146d3"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759980578860"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759980578860"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72c64c0ddd6f30955a4a1"
+  },
+  "name": "Fold Phones",
+  "slug": "fold-phones",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/foldphones-1759980644741.png"
+  ],
+  "isActive": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d2408f43c45965b146d3"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759980644745"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759980644745"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e72cdcc0ddd6f30955a4a3"
+  },
+  "name": "Accessories",
+  "slug": "accessories",
+  "imageUrl": [
+    "http://172.20.10.4:8082/assets/earburds-1759980764967.png"
+  ],
+  "isActive": true,
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "section": {
+    "$oid": "68e6d2408f43c45965b146d3"
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1759980764976"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1759980764976"
+    }
+  },
+  "__v": 0
+}]

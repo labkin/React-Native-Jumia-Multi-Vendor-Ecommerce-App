@@ -1,0 +1,625 @@
+[{
+  "_id": {
+    "$oid": "68ffd2114540920bab760a3a"
+  },
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "title": "Limited Stock Deals",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 1,
+  "showSeeAll": true,
+  "template": {
+    "$oid": "68fe58a04540920bab75d57d"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd2114540920bab760a3b"
+  },
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "title": "Shop by Category",
+  "__v": 0,
+  "alignment": "center",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 3,
+  "layoutStyle": "grid",
+  "order": 2,
+  "showSeeAll": false,
+  "template": {
+    "$oid": "68fe58a04540920bab75d582"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd2114540920bab760a3c"
+  },
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "title": "Top Phone Deals",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 3,
+  "ruleOverride": {
+    "minStock": 1,
+    "promo_flag": [],
+    "tags": [
+      "smartphones",
+      "best_deal"
+    ],
+    "sort": [
+      "best_selling",
+      "price_low"
+    ],
+    "limit": 12
+  },
+  "showSeeAll": false,
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd2114540920bab760a3d"
+  },
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "title": "Top Sellers",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  },
+  "isActive": false,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 4,
+  "showSeeAll": true,
+  "template": {
+    "$oid": "68fe58a04540920bab75d57e"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd2114540920bab760a3e"
+  },
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "title": "Best Offers",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 5,
+  "showSeeAll": true,
+  "template": {
+    "$oid": "68fe58a04540920bab75d580"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd2114540920bab760a3f"
+  },
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "title": "PHILLY OFFICIAL STORE",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 6,
+  "ruleOverride": {
+    "minStock": 1,
+    "brands": "68f4e87b3641e81807811bb5",
+    "tags": [
+      "Philly"
+    ],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 8
+  },
+  "showSeeAll": true,
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd2114540920bab760a40"
+  },
+  "category": {
+    "$oid": "68cf2bc583956681aab6c3a8"
+  },
+  "title": "New Arrivals",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 7,
+  "ruleOverride": {
+    "minStock": 1,
+    "sort": [
+      "new_arrivals"
+    ],
+    "limit": 12
+  },
+  "showSeeAll": false,
+  "template": {
+    "$oid": "68fe58a04540920bab75d584"
+  },
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859368926"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd50c4540920bab760c21"
+  },
+  "category": {
+    "$oid": "68cf2bef83956681aab6c3aa"
+  },
+  "title": "Top TV & Audio Deals",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 1,
+  "ruleOverride": {
+    "minDiscount": 40,
+    "minStock": 1,
+    "tags": [
+      "tv",
+      "audio",
+      "home_theatre",
+      "soundbar"
+    ],
+    "sort": [
+      "best_selling",
+      "price_low"
+    ],
+    "limit": 12
+  },
+  "showSeeAll": true,
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd50c4540920bab760c22"
+  },
+  "category": {
+    "$oid": "68cf2bef83956681aab6c3aa"
+  },
+  "title": "Shop by Category",
+  "__v": 0,
+  "alignment": "center",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 3,
+  "layoutStyle": "horizontal",
+  "order": 2,
+  "showSeeAll": false,
+  "template": {
+    "$oid": "68fe58a04540920bab75d582"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd50c4540920bab760c23"
+  },
+  "category": {
+    "$oid": "68cf2bef83956681aab6c3aa"
+  },
+  "title": "Limited Stock Deals",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 3,
+  "showSeeAll": true,
+  "template": {
+    "$oid": "68fe58a04540920bab75d57d"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd50c4540920bab760c24"
+  },
+  "category": {
+    "$oid": "68cf2bef83956681aab6c3aa"
+  },
+  "title": "Official Stores",
+  "__v": 0,
+  "alignment": "center",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 4,
+  "showSeeAll": false,
+  "template": {
+    "$oid": "68fe58a04540920bab75d581"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd50c4540920bab760c25"
+  },
+  "category": {
+    "$oid": "68cf2bef83956681aab6c3aa"
+  },
+  "title": "Best Offers",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 5,
+  "ruleOverride": {
+    "minDiscount": 40,
+    "minStock": 1,
+    "tags": [
+      "tv",
+      "sound_system",
+      "best_offer"
+    ],
+    "sort": [
+      "best_selling",
+      "price_low"
+    ],
+    "limit": 12
+  },
+  "showSeeAll": false,
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd6d94540920bab760d45"
+  },
+  "category": {
+    "$oid": "68cf2c1083956681aab6c3ac"
+  },
+  "title": "Must-Have Beauty Deals",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 1,
+  "ruleOverride": {
+    "minDiscount": 20,
+    "minStock": 1,
+    "tags": [
+      "beauty",
+      "skincare",
+      "personal_care",
+      "must_have"
+    ],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 12
+  },
+  "showSeeAll": false,
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd6d94540920bab760d46"
+  },
+  "category": {
+    "$oid": "68cf2c1083956681aab6c3ac"
+  },
+  "title": "Skin Routine | Simplified",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 2,
+  "ruleOverride": {
+    "minStock": 1,
+    "tags": [
+      "skincare",
+      "serum",
+      "moisturizer",
+      "cleanser"
+    ],
+    "sort": [
+      "popularity",
+      "price_low"
+    ],
+    "limit": 10
+  },
+  "showSeeAll": true,
+  "template": {
+    "$oid": "68fe58a04540920bab75d583"
+  },
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd6d94540920bab760d47"
+  },
+  "category": {
+    "$oid": "68cf2c1083956681aab6c3ac"
+  },
+  "title": "Official Stores",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 3,
+  "layoutStyle": "horizontal",
+  "order": 3,
+  "showSeeAll": false,
+  "template": {
+    "$oid": "68fe58a04540920bab75d581"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd6d94540920bab760d48"
+  },
+  "category": {
+    "$oid": "68cf2c1083956681aab6c3ac"
+  },
+  "title": "Personal Care Routine",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 4,
+  "ruleOverride": {
+    "minStock": 1,
+    "tags": [
+      "personal_care",
+      "deodorant",
+      "hair_removal",
+      "oral_care"
+    ],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 10
+  },
+  "showSeeAll": false,
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd6d94540920bab760d49"
+  },
+  "category": {
+    "$oid": "68cf2c1083956681aab6c3ac"
+  },
+  "title": "Shop by Category",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 3,
+  "layoutStyle": "horizontal",
+  "order": 5,
+  "showSeeAll": false,
+  "template": {
+    "$oid": "68fe58a04540920bab75d582"
+  },
+  "titleColor": "#F68B1E",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68ffd6d94540920bab760d4a"
+  },
+  "category": {
+    "$oid": "68cf2c1083956681aab6c3ac"
+  },
+  "title": "Nivea Official Store",
+  "__v": 0,
+  "alignment": "left",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  },
+  "isActive": true,
+  "itemsPerRow": 4,
+  "layoutStyle": "horizontal",
+  "order": 6,
+  "ruleOverride": {
+    "minStock": 1,
+    "tags": [
+      "official_store:nivea",
+      "beauty",
+      "personal_care"
+    ],
+    "sort": [
+      "best_selling",
+      "price_low"
+    ],
+    "limit": 10
+  },
+  "showSeeAll": true,
+  "titleColor": "#F68B1E",
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761859573841"
+    }
+  }
+}]

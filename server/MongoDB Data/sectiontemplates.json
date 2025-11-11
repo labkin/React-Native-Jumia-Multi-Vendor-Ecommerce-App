@@ -1,0 +1,198 @@
+[{
+  "_id": {
+    "$oid": "68fe58a04540920bab75d57d"
+  },
+  "name": "Limited Stock Deals",
+  "__v": 0,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  },
+  "rule": {
+    "minDiscount": 5,
+    "maxDiscount": 70,
+    "minStock": 1,
+    "maxStock": 10,
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "trending"
+    ],
+    "limit": 12
+  },
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68fe58a04540920bab75d57e"
+  },
+  "name": "Top Sellers",
+  "__v": 0,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  },
+  "rule": {
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 10,
+    "minStock": 1
+  },
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68fe58a04540920bab75d57f"
+  },
+  "name": "Top Deals",
+  "__v": 0,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  },
+  "rule": {
+    "minDiscount": 40,
+    "minStock": 1,
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 8
+  },
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68fe58a04540920bab75d580"
+  },
+  "name": "Best Offers",
+  "__v": 0,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  },
+  "rule": {
+    "minDiscount": 20,
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "price_low"
+    ],
+    "limit": 12,
+    "minStock": 1
+  },
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68fe58a04540920bab75d581"
+  },
+  "name": "Official Stores",
+  "__v": 0,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  },
+  "type": "brands",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68fe58a04540920bab75d582"
+  },
+  "name": "Shop by Category",
+  "__v": 0,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  },
+  "type": "subcategories",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68fe58a04540920bab75d583"
+  },
+  "name": "Must-Have Deals",
+  "__v": 0,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  },
+  "rule": {
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "trending",
+      "popularity"
+    ],
+    "limit": 10,
+    "minStock": 1,
+    "minDiscount": 40
+  },
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  }
+},{
+  "_id": {
+    "$oid": "68fe58a04540920bab75d584"
+  },
+  "name": "New Arrivals",
+  "__v": 0,
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  },
+  "rule": {
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "new_arrivals"
+    ],
+    "limit": 12,
+    "minStock": 1
+  },
+  "type": "products",
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1761499296049"
+    }
+  }
+}]

@@ -1,0 +1,275 @@
+[{
+  "_id": {
+    "$oid": "68e82740c0ddd6f30955a4b1"
+  },
+  "title": "Deal Category",
+  "type": "dealCategory",
+  "referenceId": null,
+  "order": 2,
+  "isActive": true,
+  "layoutType": "horizontal",
+  "headerBgColor": "#fff",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760044864725"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760044864725"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e82b8fa5871627c7dc47ca"
+  },
+  "title": "Flash Sales Section",
+  "type": "flashSale",
+  "referenceId": null,
+  "order": 3,
+  "isActive": true,
+  "layoutType": "horizontal",
+  "headerBgColor": "#fff",
+  "rule": {
+    "minDiscount": 20,
+    "maxDiscount": 70,
+    "isFlashSales": true,
+    "sort": [
+      "flash_sale_priority",
+      "best_selling"
+    ],
+    "limit": 10
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760045967556"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760045967556"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e82f12a5871627c7dc47cc"
+  },
+  "title": "Home Category Section",
+  "type": "homeCategory",
+  "referenceId": null,
+  "order": 4,
+  "isActive": true,
+  "layoutType": "grid",
+  "headerBgColor": "#fff",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760046866085"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760046866085"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e83628a5871627c7dc47cf"
+  },
+  "title": "Top Sellers section",
+  "type": "product",
+  "referenceId": null,
+  "order": 5,
+  "isActive": true,
+  "layoutType": "horizontal",
+  "headerBgColor": "#FF9500",
+  "rule": {
+    "minStock": 3,
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 10
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760048680281"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760048680281"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68e898a1a5871627c7dc47d1"
+  },
+  "title": "Sponsored Products",
+  "type": "product",
+  "referenceId": null,
+  "order": 7,
+  "isActive": true,
+  "layoutType": "horizontal",
+  "headerBgColor": "#FFF",
+  "rule": {
+    "minStock": 1,
+    "promo_flag": [
+      "sponsored"
+    ],
+    "tags": [],
+    "sort": [
+      "sponsored"
+    ],
+    "limit": 10
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760073889780"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760073889780"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68ea3f4bc49f574425269c99"
+  },
+  "title": "LIMITED STOCK DEALS",
+  "type": "product",
+  "referenceId": null,
+  "order": 8,
+  "isActive": true,
+  "seeAll": true,
+  "layoutType": "grid",
+  "headerBgColor": "#FF9500",
+  "rule": {
+    "maxDiscount": 70,
+    "minStock": 1,
+    "maxStock": 20,
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 10
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760182091180"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760182091180"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68ea6f70d3d3347f6d1e3385"
+  },
+  "title": "PHONE DEALS",
+  "type": "product",
+  "referenceId": null,
+  "order": 9,
+  "isActive": true,
+  "seeAll": true,
+  "layoutType": "horizontal",
+  "headerBgColor": "#FF9500",
+  "rule": {
+    "maxDiscount": 70,
+    "minStock": 1,
+    "category": {
+      "$oid": "68cf2bc583956681aab6c3a8"
+    },
+    "promo_flag": [],
+    "tags": [
+      "smartphone"
+    ],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 10
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760194416039"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760194416039"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "68ea71e7c5a0c03a080e79de"
+  },
+  "title": "TECNO OFFICIAL STORE",
+  "type": "product",
+  "referenceId": null,
+  "order": 10,
+  "isActive": true,
+  "seeAll": true,
+  "layoutType": "horizontal",
+  "headerBgColor": "#FF9500",
+  "rule": {
+    "maxDiscount": 70,
+    "minStock": 1,
+    "category": {
+      "$oid": "68cf2bc583956681aab6c3a8"
+    },
+    "brand": {
+      "$oid": "68e72df5c0ddd6f30955a4a5"
+    },
+    "promo_flag": [],
+    "tags": [],
+    "sort": [
+      "best_selling"
+    ],
+    "limit": 10
+  },
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1760195047961"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1760195047961"
+    }
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "69060dbc18bfb3a1a6badbdf"
+  },
+  "title": "Home Banner Section",
+  "type": "bannerSlider",
+  "referenceId": null,
+  "order": 1,
+  "isActive": true,
+  "seeAll": false,
+  "layoutType": "horizontal",
+  "headerBgColor": "#fff",
+  "createdAt": {
+    "$date": {
+      "$numberLong": "1762004412317"
+    }
+  },
+  "updatedAt": {
+    "$date": {
+      "$numberLong": "1762004412317"
+    }
+  },
+  "__v": 0
+}]
